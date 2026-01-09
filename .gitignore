@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+# Excel files
+*.xlsx
+.~lock.*
+
+# Screenshots and debug files
+*.png
+debug_*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
